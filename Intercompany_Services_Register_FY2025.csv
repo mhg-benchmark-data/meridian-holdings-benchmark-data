@@ -1,0 +1,5 @@
+Agreement_ID,Service_Provider,Provider_Entity_ID,Service_Recipient,Recipient_Entity_ID,Service_Description,Quarterly_Amount,Payment_Terms,Effective_Date,Agreement_Status,Last_Reviewed
+IC-AGR-001,NorthStar Logistics,MHG-NS-001,Pinnacle Services,MHG-PS-003,Logistics management and freight coordination,67500.00,Net 30,2025-01-01,Active,2024-11-15
+IC-AGR-002,Cascade Manufacturing,MHG-CM-002,Summit Digital,MHG-SD-004,Precision component manufacturing and prototyping,45000.00,Net 30,2025-01-01,Active,2024-12-01
+IC-AGR-003,Pinnacle Services,MHG-PS-003,NorthStar Logistics,MHG-NS-001,IT consulting and managed services support,22000.00,Net 45,2025-01-01,Active,2024-11-15
+IC-AGR-004,Summit Digital,MHG-SD-004,Cascade Manufacturing,MHG-CM-002,Digital marketing campaign management,18500.00,Net 30,2025-01-01,Active,2024-12-01

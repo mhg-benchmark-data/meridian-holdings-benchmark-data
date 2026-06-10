@@ -1,0 +1,459 @@
+Entity,CostCenter,Account,Period,DebitAmount,CreditAmount,NetAmount,PostingDate,JournalRef,Description
+NS,REV-001,4010,Jan-2025,0.00,412534.26,412534.26,2025-01-02,JE-NS-2025-0003,Product sales revenue - customer orders
+NS,MKT-001,6112,Jan-2025,46561.21,0.00,46561.21,2025-01-02,JE-NS-2025-0026,Trade show sponsorship - industry expo 5345
+PS,CAP-001,7005,Jan-2025,8853.59,0.00,8853.59,2025-01-02,JE-PS-2025-0074,Facility improvement project - phase #5477
+CM,ADM-003,6301,Jan-2025,53496.81,0.00,53496.81,2025-01-03,JE-CM-2025-0041,Postage and courier services
+CM,HR-001,6505,Jan-2025,13494.24,0.00,13494.24,2025-01-03,JE-CM-2025-0059,HR software subscription - monthly
+NS,MKT-001,6105,Jan-2025,71203.11,0.00,71203.11,2025-01-03,JE-NS-2025-0025,Digital ad campaign - Q1 brand awareness
+NS,DEP-001,7508,Jan-2025,6410.00,0.00,6410.00,2025-01-03,JE-NS-2025-0105,Depreciation - office equipment & fixtures
+PS,COGS-001,5015,Jan-2025,125671.25,0.00,125671.25,2025-01-03,JE-PS-2025-0015,Raw materials purchase - supplier batch #5689
+SD,REV-001,4010,Jan-2025,0.00,250004.41,250004.41,2025-01-03,JE-SD-2025-0002,Project milestone billing - deliverable #2290
+SD,COGS-001,5011,Jan-2025,100345.07,0.00,100345.07,2025-01-03,JE-SD-2025-0013,Raw materials purchase - supplier batch #5703
+SD,SLS-001,6213,Jan-2025,19149.04,0.00,19149.04,2025-01-03,JE-SD-2025-0034,CRM license fees - monthly subscription
+SD,RND-001,6606,Jan-2025,57340.59,0.00,57340.59,2025-01-03,JE-SD-2025-0067,Lab equipment calibration - quarterly
+CM,FIN-001,6813,Jan-2025,10578.71,0.00,10578.71,2025-01-06,JE-CM-2025-0094,External audit fees - Q1 interim
+CM,FIN-001,6815,Jan-2025,32035.36,0.00,32035.36,2025-01-06,JE-CM-2025-0095,Accounting software subscription - monthly
+NS,IT-001,6401,Jan-2025,44900.60,0.00,44900.60,2025-01-06,JE-NS-2025-0051,Cloud hosting fees - monthly allocation
+NS,FAC-001,6713,Jan-2025,6475.12,0.00,6475.12,2025-01-06,JE-NS-2025-0065,HVAC system servicing - quarterly
+NS,FIN-001,6814,Jan-2025,16291.37,0.00,16291.37,2025-01-06,JE-NS-2025-0086,Tax advisory services - quarterly
+NS,DEP-001,7513,Jan-2025,5994.81,0.00,5994.81,2025-01-06,JE-NS-2025-0103,"Depreciation - property, plant & equipment"
+PS,ADM-003,6300,Jan-2025,12942.44,0.00,12942.44,2025-01-06,JE-PS-2025-0044,Office supplies replenishment - monthly
+PS,ADM-003,6300,Jan-2025,16040.57,0.00,16040.57,2025-01-06,JE-PS-2025-0047,General consulting fees - compliance review
+PS,FAC-001,6702,Jan-2025,7187.65,0.00,7187.65,2025-01-06,JE-PS-2025-0065,HVAC system servicing - quarterly
+PS,FIN-001,6811,Jan-2025,11376.36,0.00,11376.36,2025-01-06,JE-PS-2025-0083,Accounting software subscription - monthly
+PS,FIN-001,6809,Jan-2025,10744.79,0.00,10744.79,2025-01-06,JE-PS-2025-0084,Tax advisory services - quarterly
+PS,DEP-001,7504,Jan-2025,7032.23,0.00,7032.23,2025-01-06,JE-PS-2025-0099,Depreciation - office equipment & fixtures
+SD,REV-001,4010,Jan-2025,0.00,484683.77,484683.77,2025-01-06,JE-SD-2025-0003,Platform usage fees - metered billing
+SD,COGS-001,5002,Jan-2025,75868.47,0.00,75868.47,2025-01-06,JE-SD-2025-0014,Direct labor allocation - production run #9307
+SD,MKT-001,6104,Jan-2025,66115.76,0.00,66115.76,2025-01-06,JE-SD-2025-0024,Trade show sponsorship - industry expo 6731
+SD,ADM-003,6305,Jan-2025,20534.49,0.00,20534.49,2025-01-06,JE-SD-2025-0042,Office supplies replenishment - monthly
+SD,ADM-003,6307,Jan-2025,13573.99,0.00,13573.99,2025-01-06,JE-SD-2025-0044,Corporate insurance premium - monthly
+SD,FIN-001,6810,Jan-2025,17439.46,0.00,17439.46,2025-01-06,JE-SD-2025-0089,External audit fees - Q1 interim
+CM,RND-001,6613,Jan-2025,44615.22,0.00,44615.22,2025-01-07,JE-CM-2025-0068,Patent filing fees - application #9056
+CM,DEP-001,7502,Jan-2025,17456.06,0.00,17456.06,2025-01-07,JE-CM-2025-0105,Amortization - intangible assets
+NS,HR-001,6503,Jan-2025,24245.62,0.00,24245.62,2025-01-07,JE-NS-2025-0059,Employee training program - batch #7267
+NS,FAC-001,6708,Jan-2025,19319.52,0.00,19319.52,2025-01-07,JE-NS-2025-0064,Building maintenance - monthly service
+SD,FAC-001,6714,Jan-2025,15764.66,0.00,15764.66,2025-01-07,JE-SD-2025-0075,HVAC system servicing - quarterly
+CM,CAP-001,7004,Jan-2025,32361.92,0.00,32361.92,2025-01-08,JE-CM-2025-0084,Vehicle fleet addition - unit #2143
+NS,COGS-001,5003,Jan-2025,500542.29,0.00,500542.29,2025-01-08,JE-NS-2025-0015,Direct labor allocation - production run #2588
+NS,CST-001,6902,Jan-2025,23993.78,0.00,23993.78,2025-01-08,JE-NS-2025-0094,Call center outsourcing - monthly
+PS,IT-001,6409,Jan-2025,32558.74,0.00,32558.74,2025-01-08,JE-PS-2025-0107,Network infrastructure maintenance
+CM,MKT-001,6102,Jan-2025,40399.19,0.00,40399.19,2025-01-09,JE-CM-2025-0024,Digital ad campaign - Q1 brand awareness
+CM,HR-001,6504,Jan-2025,24119.27,0.00,24119.27,2025-01-09,JE-CM-2025-0057,Recruitment agency fees - position #5352
+NS,REV-001,4010,Jan-2025,0.00,332771.45,332771.45,2025-01-09,JE-NS-2025-0004,Freight and logistics services revenue
+NS,SLS-001,6212,Jan-2025,61868.89,0.00,61868.89,2025-01-09,JE-NS-2025-0033,Sales commission payout - period Jan-2025
+PS,REV-001,4010,Jan-2025,0.00,235518.88,235518.88,2025-01-09,JE-PS-2025-0001,Recurring subscription revenue - monthly
+PS,COGS-001,5006,Jan-2025,210425.79,0.00,210425.79,2025-01-09,JE-PS-2025-0017,Factory overhead allocation - period close
+SD,HR-001,6503,Jan-2025,16930.20,0.00,16930.20,2025-01-09,JE-SD-2025-0061,HR software subscription - monthly
+CM,CAP-001,7013,Jan-2025,35392.77,0.00,35392.77,2025-01-10,JE-CM-2025-0085,Technology upgrade - infrastructure #6568
+NS,ADM-003,6303,Jan-2025,35867.29,0.00,35867.29,2025-01-10,JE-NS-2025-0044,Corporate insurance premium - monthly
+PS,FIN-001,6806,Jan-2025,13928.85,0.00,13928.85,2025-01-10,JE-PS-2025-0082,External audit fees - Q1 interim
+CM,COGS-001,5003,Jan-2025,396233.88,0.00,396233.88,2025-01-13,JE-CM-2025-0014,Direct labor allocation - production run #1420
+CM,COGS-001,5012,Jan-2025,536624.26,0.00,536624.26,2025-01-13,JE-CM-2025-0015,Factory overhead allocation - period close
+CM,FIN-001,6812,Jan-2025,8345.93,0.00,8345.93,2025-01-13,JE-CM-2025-0096,Tax advisory services - quarterly
+NS,ADM-003,6300,Jan-2025,24883.14,0.00,24883.14,2025-01-13,JE-NS-2025-0042,Office supplies replenishment - monthly
+NS,CAP-001,7014,Jan-2025,7135.13,0.00,7135.13,2025-01-13,JE-NS-2025-0075,Equipment purchase - requisition #8238
+NS,DEP-001,7506,Jan-2025,6921.04,0.00,6921.04,2025-01-13,JE-NS-2025-0106,Amortization - software development costs
+PS,MKT-001,6108,Jan-2025,14437.66,0.00,14437.66,2025-01-13,JE-PS-2025-0028,Trade show sponsorship - industry expo 7242
+PS,CST-001,6913,Jan-2025,27769.09,0.00,27769.09,2025-01-13,JE-PS-2025-0091,Call center outsourcing - monthly
+PS,DEP-001,7504,Jan-2025,2836.17,0.00,2836.17,2025-01-13,JE-PS-2025-0098,Amortization - intangible assets
+SD,MKT-001,6112,Jan-2025,39474.79,0.00,39474.79,2025-01-13,JE-SD-2025-0025,Marketing collateral printing - brochure run
+SD,FAC-001,6714,Jan-2025,6235.34,0.00,6235.34,2025-01-13,JE-SD-2025-0074,Building maintenance - monthly service
+SD,CAP-001,7014,Jan-2025,14305.76,0.00,14305.76,2025-01-13,JE-SD-2025-0082,Facility improvement project - phase #2259
+SD,DEP-001,7502,Jan-2025,6249.37,0.00,6249.37,2025-01-13,JE-SD-2025-0097,"Depreciation - property, plant & equipment"
+CM,REV-001,4010,Jan-2025,0.00,1105538.46,1105538.46,2025-01-14,JE-CM-2025-0002,Consulting engagement revenue - client #8428
+SD,COGS-001,5014,Jan-2025,93456.46,0.00,93456.46,2025-01-14,JE-SD-2025-0015,Factory overhead allocation - period close
+SD,RND-001,6615,Jan-2025,57859.41,0.00,57859.41,2025-01-14,JE-SD-2025-0066,R&D materials and prototyping - project #5150
+CM,IT-001,6409,Jan-2025,16622.56,0.00,16622.56,2025-01-15,JE-CM-2025-0049,Cloud hosting fees - monthly allocation
+CM,FAC-001,6701,Jan-2025,32981.43,0.00,32981.43,2025-01-15,JE-CM-2025-0074,Building maintenance - monthly service
+NS,COGS-001,5013,Jan-2025,313031.21,0.00,313031.21,2025-01-15,JE-NS-2025-0017,Materials requisition - work order WO-8651
+NS,HR-001,6507,Jan-2025,39754.38,0.00,39754.38,2025-01-15,JE-NS-2025-0058,Recruitment agency fees - position #5371
+NS,CST-001,6910,Jan-2025,15906.22,0.00,15906.22,2025-01-15,JE-NS-2025-0095,Customer support platform - subscription
+NS,ADM-003A,6310,Jan-2025,4200.00,0.00,4200.00,2025-01-15,JE-NS-2025-0842,Office supplies - NorthStar admin
+PS,SLS-001,6204,Jan-2025,26319.48,0.00,26319.48,2025-01-15,JE-PS-2025-0035,Sales commission payout - period Jan-2025
+PS,FAC-001,6703,Jan-2025,16238.15,0.00,16238.15,2025-01-15,JE-PS-2025-0066,Janitorial services - monthly contract
+NS,CAP-001,7006,Jan-2025,15184.81,0.00,15184.81,2025-01-16,JE-NS-2025-0076,Facility improvement project - phase #9375
+NS,FIN-001,6801,Jan-2025,8487.33,0.00,8487.33,2025-01-16,JE-NS-2025-0084,External audit fees - Q1 interim
+SD,ADM-003,6304,Jan-2025,16826.31,0.00,16826.31,2025-01-16,JE-SD-2025-0043,Postage and courier services
+SD,DEP-001,7511,Jan-2025,6566.02,0.00,6566.02,2025-01-16,JE-SD-2025-0098,Amortization - intangible assets
+CM,CAP-001,7007,Jan-2025,26770.14,0.00,26770.14,2025-01-17,JE-CM-2025-0082,Equipment purchase - requisition #8483
+NS,CAP-001,7005,Jan-2025,12680.06,0.00,12680.06,2025-01-17,JE-NS-2025-0077,Vehicle fleet addition - unit #2389
+PS,REV-001,4010,Jan-2025,0.00,153867.16,153867.16,2025-01-17,JE-PS-2025-0002,Product sales revenue - customer orders
+PS,HR-001,6512,Jan-2025,21550.60,0.00,21550.60,2025-01-17,JE-PS-2025-0054,HR software subscription - monthly
+CM,RND-001,6614,Jan-2025,42940.35,0.00,42940.35,2025-01-20,JE-CM-2025-0067,Research software licenses - renewal
+CM,FAC-001,6711,Jan-2025,29018.57,0.00,29018.57,2025-01-20,JE-CM-2025-0075,HVAC system servicing - quarterly
+CM,CAP-001,7004,Jan-2025,45475.17,0.00,45475.17,2025-01-20,JE-CM-2025-0083,Facility improvement project - phase #7284
+NS,REV-001,4010,Jan-2025,0.00,788551.46,788551.46,2025-01-20,JE-NS-2025-0002,License revenue - enterprise agreement
+NS,REV-001,4010,Jan-2025,0.00,304726.62,304726.62,2025-01-20,JE-NS-2025-0005,Project milestone billing - deliverable #9928
+NS,IT-001,6404,Jan-2025,35739.40,0.00,35739.40,2025-01-20,JE-NS-2025-0052,Network infrastructure maintenance
+PS,MKT-001,6103,Jan-2025,50162.34,0.00,50162.34,2025-01-20,JE-PS-2025-0027,Digital ad campaign - Q1 brand awareness
+PS,ADM-003,6308,Jan-2025,29850.13,0.00,29850.13,2025-01-20,JE-PS-2025-0046,Corporate insurance premium - monthly
+PS,DEP-001,7506,Jan-2025,8131.60,0.00,8131.60,2025-01-20,JE-PS-2025-0097,"Depreciation - property, plant & equipment"
+SD,IT-001,6413,Jan-2025,31246.92,0.00,31246.92,2025-01-20,JE-SD-2025-0051,Cloud hosting fees - monthly allocation
+SD,CAP-001,7004,Jan-2025,14930.12,0.00,14930.12,2025-01-20,JE-SD-2025-0083,Vehicle fleet addition - unit #9674
+CM,IT-001,6403,Jan-2025,29525.41,0.00,29525.41,2025-01-21,JE-CM-2025-0050,Network infrastructure maintenance
+CM,HR-001,6509,Jan-2025,11243.23,0.00,11243.23,2025-01-21,JE-CM-2025-0060,Employee wellness program - Q1
+CM,DEP-001,7507,Jan-2025,18186.13,0.00,18186.13,2025-01-21,JE-CM-2025-0106,Depreciation - office equipment & fixtures
+PS,REV-001,4010,Jan-2025,0.00,191233.02,191233.02,2025-01-21,JE-PS-2025-0005,Product sales revenue - customer orders
+PS,SLS-001,6213,Jan-2025,33790.68,0.00,33790.68,2025-01-21,JE-PS-2025-0037,Client entertainment - account #5583
+SD,SLS-001,6209,Jan-2025,32013.49,0.00,32013.49,2025-01-21,JE-SD-2025-0036,Sales travel expenses - territory #8355
+CM,REV-001,4010,Jan-2025,0.00,1324111.22,1324111.22,2025-01-22,JE-CM-2025-0003,Managed services revenue - SLA billing
+CM,IT-001,6406,Jan-2025,14594.15,0.00,14594.15,2025-01-22,JE-CM-2025-0051,Server hardware refresh - rack #5335
+PS,REV-001,4010,Jan-2025,0.00,327513.74,327513.74,2025-01-22,JE-PS-2025-0004,Recurring subscription revenue - monthly
+PS,SLS-001,6203,Jan-2025,28289.84,0.00,28289.84,2025-01-22,JE-PS-2025-0036,CRM license fees - monthly subscription
+PS,HR-001,6500,Jan-2025,13909.58,0.00,13909.58,2025-01-22,JE-PS-2025-0053,Employee training program - batch #1996
+CM,SLS-001,6211,Jan-2025,88072.34,0.00,88072.34,2025-01-23,JE-CM-2025-0033,CRM license fees - monthly subscription
+CM,IT-001,6402,Jan-2025,21707.88,0.00,21707.88,2025-01-23,JE-CM-2025-0052,Cybersecurity software licenses - annual prorate
+CM,RND-001,6608,Jan-2025,38998.24,0.00,38998.24,2025-01-23,JE-CM-2025-0065,R&D materials and prototyping - project #1659
+NS,COGS-001,5013,Jan-2025,352884.56,0.00,352884.56,2025-01-23,JE-NS-2025-0016,Factory overhead allocation - period close
+NS,ADM-003,6303,Jan-2025,31399.57,0.00,31399.57,2025-01-23,JE-NS-2025-0043,Postage and courier services
+PS,COGS-001,5004,Jan-2025,194756.60,0.00,194756.60,2025-01-23,JE-PS-2025-0018,Materials requisition - work order WO-2591
+PS,HR-001,6503,Jan-2025,5941.57,0.00,5941.57,2025-01-23,JE-PS-2025-0055,Employee wellness program - Q1
+PS,FAC-001,6715,Jan-2025,7934.20,0.00,7934.20,2025-01-23,JE-PS-2025-0064,Building maintenance - monthly service
+SD,SLS-001,6207,Jan-2025,13080.14,0.00,13080.14,2025-01-23,JE-SD-2025-0035,Client entertainment - account #8277
+SD,CAP-001,7014,Jan-2025,11264.12,0.00,11264.12,2025-01-23,JE-SD-2025-0081,Equipment purchase - requisition #7077
+CM,COGS-001,5003,Jan-2025,329502.45,0.00,329502.45,2025-01-24,JE-CM-2025-0013,Raw materials purchase - supplier batch #3683
+CM,COGS-001,5006,Jan-2025,748599.41,0.00,748599.41,2025-01-24,JE-CM-2025-0016,Materials requisition - work order WO-2245
+CM,SLS-001,6207,Jan-2025,66367.66,0.00,66367.66,2025-01-24,JE-CM-2025-0032,Sales commission payout - period Jan-2025
+CM,ADM-003,6304,Jan-2025,58703.19,0.00,58703.19,2025-01-24,JE-CM-2025-0040,Office supplies replenishment - monthly
+PS,CAP-001,7009,Jan-2025,9156.91,0.00,9156.91,2025-01-24,JE-PS-2025-0075,Vehicle fleet addition - unit #6567
+PS,CST-001,6913,Jan-2025,13810.91,0.00,13810.91,2025-01-24,JE-PS-2025-0092,Customer support platform - subscription
+SD,FIN-001,6802,Jan-2025,10840.54,0.00,10840.54,2025-01-24,JE-SD-2025-0090,Accounting software subscription - monthly
+CM,MKT-001,6114,Jan-2025,22332.61,0.00,22332.61,2025-01-27,JE-CM-2025-0026,Marketing collateral printing - brochure run
+CM,RND-001,6605,Jan-2025,30046.19,0.00,30046.19,2025-01-27,JE-CM-2025-0066,Lab equipment calibration - quarterly
+CM,DEP-001,7505,Jan-2025,9357.81,0.00,9357.81,2025-01-27,JE-CM-2025-0104,"Depreciation - property, plant & equipment"
+NS,REV-001,4010,Jan-2025,0.00,311416.21,311416.21,2025-01-27,JE-NS-2025-0001,Freight and logistics services revenue
+NS,COGS-001,5015,Jan-2025,175141.94,0.00,175141.94,2025-01-27,JE-NS-2025-0014,Raw materials purchase - supplier batch #7669
+NS,MKT-001,6114,Jan-2025,63535.68,0.00,63535.68,2025-01-27,JE-NS-2025-0027,Marketing collateral printing - brochure run
+NS,FAC-001,6710,Jan-2025,19805.36,0.00,19805.36,2025-01-27,JE-NS-2025-0066,Janitorial services - monthly contract
+PS,COGS-001,5007,Jan-2025,55646.36,0.00,55646.36,2025-01-27,JE-PS-2025-0016,Direct labor allocation - production run #6772
+PS,HR-001,6509,Jan-2025,7078.25,0.00,7078.25,2025-01-27,JE-PS-2025-0052,Recruitment agency fees - position #8504
+PS,CAP-001,7000,Jan-2025,6989.50,0.00,6989.50,2025-01-27,JE-PS-2025-0073,Equipment purchase - requisition #5381
+PS,IT-001,6410,Jan-2025,9941.26,0.00,9941.26,2025-01-27,JE-PS-2025-0106,Cloud hosting fees - monthly allocation
+SD,REV-001,4010,Jan-2025,0.00,155311.82,155311.82,2025-01-27,JE-SD-2025-0001,Consulting engagement revenue - client #4923
+SD,MKT-001,6104,Jan-2025,26659.45,0.00,26659.45,2025-01-27,JE-SD-2025-0023,Digital ad campaign - Q1 brand awareness
+SD,SLS-001,6205,Jan-2025,12197.33,0.00,12197.33,2025-01-27,JE-SD-2025-0033,Sales commission payout - period Jan-2025
+SD,IT-001,6409,Jan-2025,63793.08,0.00,63793.08,2025-01-27,JE-SD-2025-0052,Network infrastructure maintenance
+SD,HR-001,6500,Jan-2025,8638.17,0.00,8638.17,2025-01-27,JE-SD-2025-0059,Recruitment agency fees - position #6850
+SD,HR-001,6502,Jan-2025,17271.63,0.00,17271.63,2025-01-27,JE-SD-2025-0060,Employee training program - batch #6649
+CM,HR-001,6504,Jan-2025,29923.26,0.00,29923.26,2025-01-28,JE-CM-2025-0058,Employee training program - batch #2169
+CM,REV-001,4010,Jan-2025,0.00,990350.32,990350.32,2025-01-29,JE-CM-2025-0001,Project milestone billing - deliverable #2654
+NS,FIN-001,6803,Jan-2025,18061.30,0.00,18061.30,2025-01-29,JE-NS-2025-0085,Accounting software subscription - monthly
+NS,DEP-001,7514,Jan-2025,8674.15,0.00,8674.15,2025-01-29,JE-NS-2025-0104,Amortization - intangible assets
+PS,REV-001,4010,Jan-2025,0.00,241867.20,241867.20,2025-01-29,JE-PS-2025-0003,Product sales revenue - customer orders
+PS,ADM-003,6304,Jan-2025,13166.86,0.00,13166.86,2025-01-29,JE-PS-2025-0045,Postage and courier services
+CM,MKT-001,6114,Jan-2025,32028.20,0.00,32028.20,2025-01-30,JE-CM-2025-0025,Trade show sponsorship - industry expo 4995
+NS,SLS-001,6207,Jan-2025,67411.11,0.00,67411.11,2025-01-30,JE-NS-2025-0034,CRM license fees - monthly subscription
+SD,ADM-003,6311,Jan-2025,7065.21,0.00,7065.21,2025-01-30,JE-SD-2025-0045,General consulting fees - compliance review
+SD,DEP-001,7505,Jan-2025,2184.61,0.00,2184.61,2025-01-30,JE-SD-2025-0099,Depreciation - office equipment & fixtures
+CM,ADM-003,6309,Feb-2025,37999.85,0.00,37999.85,2025-02-03,JE-CM-2025-0042,Office supplies replenishment - monthly
+CM,IT-001,6413,Feb-2025,48867.28,0.00,48867.28,2025-02-03,JE-CM-2025-0053,Cloud hosting fees - monthly allocation
+CM,FIN-001,6802,Feb-2025,20554.08,0.00,20554.08,2025-02-03,JE-CM-2025-0098,Accounting software subscription - monthly
+CM,DEP-001,7514,Feb-2025,8618.84,0.00,8618.84,2025-02-03,JE-CM-2025-0107,"Depreciation - property, plant & equipment"
+NS,MKT-001,6101,Feb-2025,65723.54,0.00,65723.54,2025-02-03,JE-NS-2025-0030,Marketing collateral printing - brochure run
+NS,ADM-003,6300,Feb-2025,28874.77,0.00,28874.77,2025-02-03,JE-NS-2025-0048,General consulting fees - compliance review
+NS,FAC-001,6713,Feb-2025,17823.01,0.00,17823.01,2025-02-03,JE-NS-2025-0067,Building maintenance - monthly service
+NS,CAP-001,7001,Feb-2025,9326.97,0.00,9326.97,2025-02-03,JE-NS-2025-0080,Vehicle fleet addition - unit #5011
+NS,DEP-001,7511,Feb-2025,6759.29,0.00,6759.29,2025-02-03,JE-NS-2025-0109,Depreciation - office equipment & fixtures
+PS,REV-001,4010,Feb-2025,0.00,344507.53,344507.53,2025-02-03,JE-PS-2025-0006,Product sales revenue - customer orders
+PS,FIN-001,6806,Feb-2025,11294.32,0.00,11294.32,2025-02-03,JE-PS-2025-0085,External audit fees - Q1 interim
+PS,FIN-001,6815,Feb-2025,10502.45,0.00,10502.45,2025-02-03,JE-PS-2025-0088,Banking fees and charges - monthly
+SD,ADM-003,6310,Feb-2025,26957.39,0.00,26957.39,2025-02-03,JE-SD-2025-0047,Postage and courier services
+SD,IT-001,6407,Feb-2025,47935.37,0.00,47935.37,2025-02-03,JE-SD-2025-0055,Server hardware refresh - rack #3352
+CM,REV-001,4010,Feb-2025,0.00,613383.87,613383.87,2025-02-04,JE-CM-2025-0004,Manufacturing output billing - production lot #3803
+CM,COGS-001,5010,Feb-2025,245076.18,0.00,245076.18,2025-02-04,JE-CM-2025-0019,Factory overhead allocation - period close
+NS,REV-001,4010,Feb-2025,0.00,239720.32,239720.32,2025-02-04,JE-NS-2025-0009,License revenue - enterprise agreement
+NS,ADM-003,6313,Feb-2025,25674.58,0.00,25674.58,2025-02-04,JE-NS-2025-0047,Corporate insurance premium - monthly
+PS,HR-001,6504,Feb-2025,20013.72,0.00,20013.72,2025-02-04,JE-PS-2025-0056,Recruitment agency fees - position #5505
+PS,CST-001,6913,Feb-2025,28057.38,0.00,28057.38,2025-02-04,JE-PS-2025-0094,Customer support platform - subscription
+SD,MKT-001,6113,Feb-2025,16335.07,0.00,16335.07,2025-02-04,JE-SD-2025-0027,Trade show sponsorship - industry expo 9331
+SD,ADM-003,6311,Feb-2025,11873.82,0.00,11873.82,2025-02-04,JE-SD-2025-0046,Office supplies replenishment - monthly
+SD,FAC-001,6712,Feb-2025,11889.79,0.00,11889.79,2025-02-04,JE-SD-2025-0077,HVAC system servicing - quarterly
+CM,SLS-001,6206,Feb-2025,50971.18,0.00,50971.18,2025-02-05,JE-CM-2025-0036,Client entertainment - account #6169
+CM,SLS-001,6205,Feb-2025,30740.11,0.00,30740.11,2025-02-05,JE-CM-2025-0037,Sales travel expenses - territory #4138
+CM,FAC-001,6700,Feb-2025,10943.10,0.00,10943.10,2025-02-05,JE-CM-2025-0077,HVAC system servicing - quarterly
+PS,REV-001,4010,Feb-2025,0.00,212042.38,212042.38,2025-02-05,JE-PS-2025-0008,Consulting engagement revenue - client #8123
+PS,MKT-001,6104,Feb-2025,9695.70,0.00,9695.70,2025-02-05,JE-PS-2025-0032,Social media management fees - monthly
+PS,SLS-001,6211,Feb-2025,29748.45,0.00,29748.45,2025-02-05,JE-PS-2025-0039,CRM license fees - monthly subscription
+SD,COGS-001,5010,Feb-2025,51930.46,0.00,51930.46,2025-02-05,JE-SD-2025-0018,Factory overhead allocation - period close
+SD,IT-001,6415,Feb-2025,27488.42,0.00,27488.42,2025-02-05,JE-SD-2025-0054,Network infrastructure maintenance
+SD,CAP-001,7000,Feb-2025,15010.93,0.00,15010.93,2025-02-05,JE-SD-2025-0084,Equipment purchase - requisition #4048
+NS,SLS-001,6209,Feb-2025,38866.84,0.00,38866.84,2025-02-06,JE-NS-2025-0037,Client entertainment - account #8491
+SD,COGS-001,5001,Feb-2025,92711.74,0.00,92711.74,2025-02-06,JE-SD-2025-0017,Direct labor allocation - production run #8381
+CM,ADM-003,6301,Feb-2025,32156.81,0.00,32156.81,2025-02-07,JE-CM-2025-0044,Corporate insurance premium - monthly
+PS,REV-001,4010,Feb-2025,0.00,328101.96,328101.96,2025-02-07,JE-PS-2025-0009,Platform usage fees - metered billing
+PS,COGS-001,5006,Feb-2025,134883.00,0.00,134883.00,2025-02-07,JE-PS-2025-0021,Factory overhead allocation - period close
+PS,ADM-003,6308,Feb-2025,46212.45,0.00,46212.45,2025-02-07,JE-PS-2025-0049,Postage and courier services
+PS,CST-001,6914,Feb-2025,15622.62,0.00,15622.62,2025-02-07,JE-PS-2025-0093,Call center outsourcing - monthly
+SD,DEP-001,7505,Feb-2025,5648.14,0.00,5648.14,2025-02-07,JE-SD-2025-0101,Amortization - intangible assets
+CM,ADM-003A,6320,Feb-2025,6800.00,0.00,6800.00,2025-02-08,JE-CM-2025-0198,Administrative services - legacy vendor contract
+CM,MKT-001,6111,Feb-2025,14800.35,0.00,14800.35,2025-02-10,JE-CM-2025-0027,Digital ad campaign - Q1 brand awareness
+NS,REV-001,4010,Feb-2025,0.00,867713.22,867713.22,2025-02-10,JE-NS-2025-0008,Managed services revenue - SLA billing
+NS,COGS-001,5006,Feb-2025,512595.28,0.00,512595.28,2025-02-10,JE-NS-2025-0019,Direct labor allocation - production run #4116
+NS,MKT-001,6109,Feb-2025,62516.94,0.00,62516.94,2025-02-10,JE-NS-2025-0029,Trade show sponsorship - industry expo 4566
+NS,SLS-001,6206,Feb-2025,17159.07,0.00,17159.07,2025-02-10,JE-NS-2025-0035,Sales commission payout - period Feb-2025
+NS,SLS-001,6208,Feb-2025,43006.14,0.00,43006.14,2025-02-10,JE-NS-2025-0036,CRM license fees - monthly subscription
+NS,ADM-003,6308,Feb-2025,24210.25,0.00,24210.25,2025-02-10,JE-NS-2025-0045,Office supplies replenishment - monthly
+NS,IT-001,6407,Feb-2025,51350.53,0.00,51350.53,2025-02-10,JE-NS-2025-0054,Network infrastructure maintenance
+NS,CAP-001,7006,Feb-2025,13699.11,0.00,13699.11,2025-02-10,JE-NS-2025-0079,Facility improvement project - phase #3414
+PS,FIN-001,6804,Feb-2025,4033.84,0.00,4033.84,2025-02-10,JE-PS-2025-0086,Accounting software subscription - monthly
+PS,IT-001,6404,Feb-2025,23754.12,0.00,23754.12,2025-02-10,JE-PS-2025-0109,Network infrastructure maintenance
+SD,REV-001,4010,Feb-2025,0.00,141096.67,141096.67,2025-02-10,JE-SD-2025-0008,Project milestone billing - deliverable #2049
+SD,RND-001,6603,Feb-2025,58821.60,0.00,58821.60,2025-02-10,JE-SD-2025-0068,R&D materials and prototyping - project #7029
+SD,CAP-001,7008,Feb-2025,11819.17,0.00,11819.17,2025-02-10,JE-SD-2025-0086,Vehicle fleet addition - unit #8311
+SD,FIN-001,6804,Feb-2025,8361.11,0.00,8361.11,2025-02-10,JE-SD-2025-0093,Tax advisory services - quarterly
+CM,SLS-001,6208,Feb-2025,35355.70,0.00,35355.70,2025-02-11,JE-CM-2025-0035,CRM license fees - monthly subscription
+CM,FAC-001,6714,Feb-2025,23094.30,0.00,23094.30,2025-02-11,JE-CM-2025-0076,Building maintenance - monthly service
+NS,CST-001,6912,Feb-2025,15212.79,0.00,15212.79,2025-02-11,JE-NS-2025-0098,Warranty claim processing - batch #7865
+PS,COGS-001,5010,Feb-2025,110869.50,0.00,110869.50,2025-02-11,JE-PS-2025-0020,Direct labor allocation - production run #7807
+PS,FIN-001,6810,Feb-2025,8119.39,0.00,8119.39,2025-02-11,JE-PS-2025-0087,Tax advisory services - quarterly
+PS,IT-001,6407,Feb-2025,20445.88,0.00,20445.88,2025-02-11,JE-PS-2025-0108,Cloud hosting fees - monthly allocation
+SD,MKT-001,6105,Feb-2025,40060.49,0.00,40060.49,2025-02-11,JE-SD-2025-0029,Social media management fees - monthly
+CM,MKT-001,6108,Feb-2025,51823.88,0.00,51823.88,2025-02-12,JE-CM-2025-0028,Trade show sponsorship - industry expo 5526
+CM,RND-001,6603,Feb-2025,84586.85,0.00,84586.85,2025-02-12,JE-CM-2025-0069,R&D materials and prototyping - project #3634
+CM,RND-001,6613,Feb-2025,77813.15,0.00,77813.15,2025-02-12,JE-CM-2025-0070,Lab equipment calibration - quarterly
+CM,CAP-001,7012,Feb-2025,47357.27,0.00,47357.27,2025-02-12,JE-CM-2025-0088,Vehicle fleet addition - unit #8460
+CM,CAP-001,7006,Feb-2025,52500.07,0.00,52500.07,2025-02-12,JE-CM-2025-0089,Technology upgrade - infrastructure #4912
+CM,FIN-001,6815,Feb-2025,20429.97,0.00,20429.97,2025-02-12,JE-CM-2025-0097,External audit fees - Q1 interim
+NS,REV-001,4010,Feb-2025,0.00,695516.87,695516.87,2025-02-12,JE-NS-2025-0007,Consulting engagement revenue - client #3547
+NS,SLS-001,6202,Feb-2025,27687.95,0.00,27687.95,2025-02-12,JE-NS-2025-0038,Sales travel expenses - territory #1152
+SD,MKT-001,6104,Feb-2025,42834.83,0.00,42834.83,2025-02-12,JE-SD-2025-0026,Digital ad campaign - Q1 brand awareness
+CM,COGS-001,5013,Feb-2025,565424.94,0.00,565424.94,2025-02-13,JE-CM-2025-0018,Direct labor allocation - production run #7071
+SD,MKT-001,6100,Feb-2025,36469.61,0.00,36469.61,2025-02-13,JE-SD-2025-0028,Marketing collateral printing - brochure run
+SD,SLS-001,6214,Feb-2025,33591.94,0.00,33591.94,2025-02-13,JE-SD-2025-0038,CRM license fees - monthly subscription
+CM,HR-001,6508,Feb-2025,43239.60,0.00,43239.60,2025-02-14,JE-CM-2025-0061,Recruitment agency fees - position #9199
+PS,CAP-001,7002,Feb-2025,3593.88,0.00,3593.88,2025-02-14,JE-PS-2025-0076,Equipment purchase - requisition #3324
+SD,REV-001,4010,Feb-2025,0.00,193590.78,193590.78,2025-02-14,JE-SD-2025-0006,Managed services revenue - SLA billing
+SD,RND-001,6610,Feb-2025,48374.31,0.00,48374.31,2025-02-14,JE-SD-2025-0070,Research software licenses - renewal
+CM,REV-001,4010,Feb-2025,0.00,937781.01,937781.01,2025-02-17,JE-CM-2025-0006,License revenue - enterprise agreement
+CM,COGS-001,5015,Feb-2025,653990.19,0.00,653990.19,2025-02-17,JE-CM-2025-0020,Materials requisition - work order WO-2729
+CM,ADM-003,6314,Feb-2025,28646.58,0.00,28646.58,2025-02-17,JE-CM-2025-0043,Postage and courier services
+CM,ADM-003,6303,Feb-2025,12296.76,0.00,12296.76,2025-02-17,JE-CM-2025-0045,General consulting fees - compliance review
+CM,CAP-001,7015,Feb-2025,13964.87,0.00,13964.87,2025-02-17,JE-CM-2025-0087,Facility improvement project - phase #6654
+CM,DEP-001,7511,Feb-2025,10775.11,0.00,10775.11,2025-02-17,JE-CM-2025-0109,Depreciation - office equipment & fixtures
+NS,COGS-001,5005,Feb-2025,193872.04,0.00,193872.04,2025-02-17,JE-NS-2025-0021,Materials requisition - work order WO-5563
+NS,ADM-003,6308,Feb-2025,16240.40,0.00,16240.40,2025-02-17,JE-NS-2025-0046,Postage and courier services
+NS,HR-001,6511,Feb-2025,44551.02,0.00,44551.02,2025-02-17,JE-NS-2025-0060,Recruitment agency fees - position #6000
+NS,FAC-001,6702,Feb-2025,16647.08,0.00,16647.08,2025-02-17,JE-NS-2025-0069,Janitorial services - monthly contract
+NS,FIN-001,6805,Feb-2025,12107.49,0.00,12107.49,2025-02-17,JE-NS-2025-0088,Accounting software subscription - monthly
+NS,FIN-001,6808,Feb-2025,11539.78,0.00,11539.78,2025-02-17,JE-NS-2025-0089,Tax advisory services - quarterly
+NS,CST-001,6900,Feb-2025,10706.71,0.00,10706.71,2025-02-17,JE-NS-2025-0097,Customer support platform - subscription
+NS,DEP-001,7508,Feb-2025,7451.80,0.00,7451.80,2025-02-17,JE-NS-2025-0107,"Depreciation - property, plant & equipment"
+NS,DEP-001,7500,Feb-2025,13788.91,0.00,13788.91,2025-02-17,JE-NS-2025-0108,Amortization - intangible assets
+PS,SLS-001,6207,Feb-2025,56951.55,0.00,56951.55,2025-02-17,JE-PS-2025-0038,Sales commission payout - period Feb-2025
+PS,FAC-001,6711,Feb-2025,16276.28,0.00,16276.28,2025-02-17,JE-PS-2025-0068,HVAC system servicing - quarterly
+SD,RND-001,6612,Feb-2025,17604.09,0.00,17604.09,2025-02-17,JE-SD-2025-0069,Lab equipment calibration - quarterly
+SD,FAC-001,6708,Feb-2025,3478.98,0.00,3478.98,2025-02-17,JE-SD-2025-0076,Building maintenance - monthly service
+SD,CAP-001,7012,Feb-2025,20419.90,0.00,20419.90,2025-02-17,JE-SD-2025-0085,Facility improvement project - phase #2929
+NS,FAC-001,6706,Feb-2025,5768.46,0.00,5768.46,2025-02-18,JE-NS-2025-0068,HVAC system servicing - quarterly
+PS,HR-001,6513,Feb-2025,15027.19,0.00,15027.19,2025-02-18,JE-PS-2025-0059,Employee wellness program - Q1
+SD,REV-001,4010,Feb-2025,0.00,212199.00,212199.00,2025-02-18,JE-SD-2025-0007,Platform usage fees - metered billing
+SD,FAC-001,6705,Feb-2025,6631.23,0.00,6631.23,2025-02-18,JE-SD-2025-0078,Janitorial services - monthly contract
+SD,FIN-001,6807,Feb-2025,9514.30,0.00,9514.30,2025-02-18,JE-SD-2025-0092,Accounting software subscription - monthly
+SD,DEP-001,7504,Feb-2025,3881.74,0.00,3881.74,2025-02-18,JE-SD-2025-0100,"Depreciation - property, plant & equipment"
+CM,REV-001,4010,Feb-2025,0.00,908158.72,908158.72,2025-02-19,JE-CM-2025-0005,Project milestone billing - deliverable #3677
+CM,MKT-001,6100,Feb-2025,21695.77,0.00,21695.77,2025-02-19,JE-CM-2025-0029,Marketing collateral printing - brochure run
+CM,HR-001,6515,Feb-2025,33980.40,0.00,33980.40,2025-02-19,JE-CM-2025-0062,Employee training program - batch #8172
+CM,FAC-001,6700,Feb-2025,13414.29,0.00,13414.29,2025-02-19,JE-CM-2025-0079,Facility security services - monthly
+NS,COGS-001,5014,Feb-2025,508683.71,0.00,508683.71,2025-02-19,JE-NS-2025-0020,Factory overhead allocation - period close
+PS,MKT-001,6110,Feb-2025,36998.77,0.00,36998.77,2025-02-19,JE-PS-2025-0029,Digital ad campaign - Q1 brand awareness
+PS,FAC-001,6710,Feb-2025,15723.72,0.00,15723.72,2025-02-19,JE-PS-2025-0067,Building maintenance - monthly service
+SD,REV-001,4010,Feb-2025,0.00,106970.88,106970.88,2025-02-19,JE-SD-2025-0005,Project milestone billing - deliverable #6107
+CM,CAP-001,7015,Feb-2025,26177.79,0.00,26177.79,2025-02-20,JE-CM-2025-0086,Equipment purchase - requisition #3434
+PS,ADM-003,6310,Feb-2025,27947.55,0.00,27947.55,2025-02-20,JE-PS-2025-0048,Office supplies replenishment - monthly
+PS,ADM-003A,6315,Feb-2025,3150.00,0.00,3150.00,2025-02-20,JE-PS-2025-0155,Printing and stationery - Pinnacle admin office
+NS,FAC-001,6710,Feb-2025,6801.45,0.00,6801.45,2025-02-21,JE-NS-2025-0070,Facility security services - monthly
+PS,HR-001,6510,Feb-2025,6179.16,0.00,6179.16,2025-02-21,JE-PS-2025-0057,Employee training program - batch #7240
+PS,HR-001,6509,Feb-2025,6299.93,0.00,6299.93,2025-02-21,JE-PS-2025-0058,HR software subscription - monthly
+SD,REV-001,4010,Feb-2025,0.00,266142.67,266142.67,2025-02-21,JE-SD-2025-0004,License revenue - enterprise agreement
+SD,COGS-001,5015,Feb-2025,128597.80,0.00,128597.80,2025-02-21,JE-SD-2025-0016,Raw materials purchase - supplier batch #9214
+SD,IT-001,6414,Feb-2025,21536.21,0.00,21536.21,2025-02-21,JE-SD-2025-0053,Cloud hosting fees - monthly allocation
+CM,REV-001,4010,Feb-2025,0.00,920676.40,920676.40,2025-02-24,JE-CM-2025-0007,Freight and logistics services revenue
+CM,COGS-001,5003,Feb-2025,604068.69,0.00,604068.69,2025-02-24,JE-CM-2025-0017,Raw materials purchase - supplier batch #1672
+CM,SLS-001,6214,Feb-2025,40493.01,0.00,40493.01,2025-02-24,JE-CM-2025-0034,Sales commission payout - period Feb-2025
+CM,IT-001,6415,Feb-2025,38682.72,0.00,38682.72,2025-02-24,JE-CM-2025-0054,Network infrastructure maintenance
+CM,FAC-001,6705,Feb-2025,17648.31,0.00,17648.31,2025-02-24,JE-CM-2025-0078,Janitorial services - monthly contract
+CM,FIN-001,6809,Feb-2025,12055.95,0.00,12055.95,2025-02-24,JE-CM-2025-0099,Tax advisory services - quarterly
+CM,DEP-001,7505,Feb-2025,14804.70,0.00,14804.70,2025-02-24,JE-CM-2025-0108,Amortization - intangible assets
+CM,DEP-001,7513,Feb-2025,10801.35,0.00,10801.35,2025-02-24,JE-CM-2025-0110,Amortization - software development costs
+NS,MKT-001,6115,Feb-2025,60459.52,0.00,60459.52,2025-02-24,JE-NS-2025-0028,Digital ad campaign - Q1 brand awareness
+NS,FIN-001,6808,Feb-2025,8839.66,0.00,8839.66,2025-02-24,JE-NS-2025-0090,Banking fees and charges - monthly
+PS,MKT-001,6102,Feb-2025,12181.25,0.00,12181.25,2025-02-24,JE-PS-2025-0030,Trade show sponsorship - industry expo 8606
+PS,MKT-001,6109,Feb-2025,15924.28,0.00,15924.28,2025-02-24,JE-PS-2025-0031,Marketing collateral printing - brochure run
+SD,ADM-003,6310,Feb-2025,18008.79,0.00,18008.79,2025-02-24,JE-SD-2025-0048,Corporate insurance premium - monthly
+SD,HR-001,6505,Feb-2025,12149.46,0.00,12149.46,2025-02-24,JE-SD-2025-0062,Recruitment agency fees - position #8612
+SD,HR-001,6515,Feb-2025,29850.54,0.00,29850.54,2025-02-24,JE-SD-2025-0063,Employee training program - batch #3986
+SD,FIN-001,6805,Feb-2025,9844.59,0.00,9844.59,2025-02-24,JE-SD-2025-0091,External audit fees - Q1 interim
+SD,DEP-001,7507,Feb-2025,5470.12,0.00,5470.12,2025-02-24,JE-SD-2025-0102,Depreciation - office equipment & fixtures
+NS,COGS-001,5010,Feb-2025,190408.97,0.00,190408.97,2025-02-25,JE-NS-2025-0018,Raw materials purchase - supplier batch #2790
+NS,FIN-001,6813,Feb-2025,8673.07,0.00,8673.07,2025-02-25,JE-NS-2025-0087,External audit fees - Q1 interim
+PS,COGS-001,5004,Feb-2025,172301.93,0.00,172301.93,2025-02-25,JE-PS-2025-0019,Raw materials purchase - supplier batch #2476
+PS,CAP-001,7000,Feb-2025,13734.95,0.00,13734.95,2025-02-25,JE-PS-2025-0077,Facility improvement project - phase #2503
+PS,CAP-001,7006,Feb-2025,10171.17,0.00,10171.17,2025-02-25,JE-PS-2025-0078,Vehicle fleet addition - unit #7163
+NS,CAP-001,7007,Feb-2025,11973.92,0.00,11973.92,2025-02-26,JE-NS-2025-0078,Equipment purchase - requisition #6085
+NS,CST-001,6900,Feb-2025,15120.50,0.00,15120.50,2025-02-26,JE-NS-2025-0096,Call center outsourcing - monthly
+PS,REV-001,4010,Feb-2025,0.00,295348.13,295348.13,2025-02-26,JE-PS-2025-0007,Consulting engagement revenue - client #6573
+PS,DEP-001,7502,Feb-2025,9200.42,0.00,9200.42,2025-02-26,JE-PS-2025-0100,"Depreciation - property, plant & equipment"
+PS,DEP-001,7515,Feb-2025,8799.58,0.00,8799.58,2025-02-26,JE-PS-2025-0101,Amortization - intangible assets
+NS,REV-001,4010,Feb-2025,0.00,407049.59,407049.59,2025-02-27,JE-NS-2025-0006,Recurring subscription revenue - monthly
+NS,IT-001,6401,Feb-2025,26409.47,0.00,26409.47,2025-02-27,JE-NS-2025-0053,Cloud hosting fees - monthly allocation
+NS,HR-001,6507,Feb-2025,20088.98,0.00,20088.98,2025-02-27,JE-NS-2025-0061,Employee training program - batch #4652
+PS,COGS-001,5011,Feb-2025,160145.57,0.00,160145.57,2025-02-27,JE-PS-2025-0022,Materials requisition - work order WO-9697
+SD,SLS-001,6215,Feb-2025,45968.06,0.00,45968.06,2025-02-27,JE-SD-2025-0037,Sales commission payout - period Feb-2025
+CM,HR-001,6502,Mar-2025,45332.85,0.00,45332.85,2025-03-03,JE-CM-2025-0064,Employee training program - batch #4750
+CM,RND-001,6614,Mar-2025,58934.72,0.00,58934.72,2025-03-03,JE-CM-2025-0071,R&D materials and prototyping - project #2442
+CM,CAP-001,7004,Mar-2025,31411.16,0.00,31411.16,2025-03-03,JE-CM-2025-0092,Vehicle fleet addition - unit #9229
+CM,FIN-001,6810,Mar-2025,14770.84,0.00,14770.84,2025-03-03,JE-CM-2025-0102,Tax advisory services - quarterly
+PS,SLS-001,6210,Mar-2025,17800.18,0.00,17800.18,2025-03-03,JE-PS-2025-0042,Client entertainment - account #4990
+CM,ADM-003,6307,Mar-2025,35969.77,0.00,35969.77,2025-03-04,JE-CM-2025-0047,Postage and courier services
+NS,REV-001,4010,Mar-2025,0.00,504937.51,504937.51,2025-03-04,JE-NS-2025-0011,Freight and logistics services revenue
+NS,FIN-001,6804,Mar-2025,8522.78,0.00,8522.78,2025-03-04,JE-NS-2025-0093,Tax advisory services - quarterly
+PS,COGS-001,5004,Mar-2025,86216.77,0.00,86216.77,2025-03-04,JE-PS-2025-0025,Factory overhead allocation - period close
+PS,CST-001,6912,Mar-2025,22806.02,0.00,22806.02,2025-03-04,JE-PS-2025-0095,Call center outsourcing - monthly
+SD,REV-001,4010,Mar-2025,0.00,347607.73,347607.73,2025-03-04,JE-SD-2025-0010,Service revenue - contract fulfillment
+SD,REV-001,4010,Mar-2025,0.00,361659.29,361659.29,2025-03-04,JE-SD-2025-0011,Freight and logistics services revenue
+SD,RND-001,6613,Mar-2025,31373.73,0.00,31373.73,2025-03-04,JE-SD-2025-0072,Lab equipment calibration - quarterly
+SD,FAC-001,6707,Mar-2025,9611.84,0.00,9611.84,2025-03-04,JE-SD-2025-0080,HVAC system servicing - quarterly
+SD,FIN-001,6809,Mar-2025,13189.83,0.00,13189.83,2025-03-04,JE-SD-2025-0095,Accounting software subscription - monthly
+SD,DEP-001,7505,Mar-2025,2158.38,0.00,2158.38,2025-03-04,JE-SD-2025-0105,Depreciation - office equipment & fixtures
+CM,RND-001,6612,Mar-2025,64929.70,0.00,64929.70,2025-03-05,JE-CM-2025-0073,Research software licenses - renewal
+CM,FAC-001,6714,Mar-2025,19134.92,0.00,19134.92,2025-03-05,JE-CM-2025-0080,Building maintenance - monthly service
+CM,FIN-001,6814,Mar-2025,5437.94,0.00,5437.94,2025-03-05,JE-CM-2025-0100,External audit fees - Q1 interim
+PS,MKT-001,6107,Mar-2025,30006.48,0.00,30006.48,2025-03-05,JE-PS-2025-0033,Digital ad campaign - Q1 brand awareness
+SD,ADM-003A,6325,Mar-2025,2900.00,0.00,2900.00,2025-03-05,JE-SD-2025-0267,Office furniture replacement - Summit Digital
+CM,ADM-003,6304,Mar-2025,32472.35,0.00,32472.35,2025-03-06,JE-CM-2025-0046,Office supplies replenishment - monthly
+NS,CAP-001,7000,Mar-2025,11599.78,0.00,11599.78,2025-03-06,JE-NS-2025-0083,Vehicle fleet addition - unit #2746
+NS,DEP-001,7515,Mar-2025,4147.34,0.00,4147.34,2025-03-06,JE-NS-2025-0112,Depreciation - office equipment & fixtures
+PS,MKT-001,6112,Mar-2025,39353.52,0.00,39353.52,2025-03-06,JE-PS-2025-0034,Trade show sponsorship - industry expo 8432
+PS,SLS-001,6206,Mar-2025,15341.75,0.00,15341.75,2025-03-06,JE-PS-2025-0043,Sales travel expenses - territory #2124
+PS,CAP-001,7005,Mar-2025,5960.12,0.00,5960.12,2025-03-06,JE-PS-2025-0080,Facility improvement project - phase #1815
+PS,DEP-001,7514,Mar-2025,3458.77,0.00,3458.77,2025-03-06,JE-PS-2025-0103,Amortization - intangible assets
+SD,MKT-001,6104,Mar-2025,68365.19,0.00,68365.19,2025-03-06,JE-SD-2025-0030,Digital ad campaign - Q1 brand awareness
+SD,CAP-001,7002,Mar-2025,15402.20,0.00,15402.20,2025-03-06,JE-SD-2025-0088,Facility improvement project - phase #8406
+CM,COGS-001,5008,Mar-2025,598495.57,0.00,598495.57,2025-03-07,JE-CM-2025-0022,Direct labor allocation - production run #9817
+SD,SLS-001,6206,Mar-2025,32671.03,0.00,32671.03,2025-03-07,JE-SD-2025-0039,Sales commission payout - period Mar-2025
+SD,DEP-001,7510,Mar-2025,3665.43,0.00,3665.43,2025-03-07,JE-SD-2025-0106,Amortization - software development costs
+CM,REV-001,4010,Mar-2025,0.00,877063.17,877063.17,2025-03-10,JE-CM-2025-0009,Manufacturing output billing - production lot #6155
+CM,REV-001,4010,Mar-2025,0.00,292217.63,292217.63,2025-03-10,JE-CM-2025-0010,Platform usage fees - metered billing
+CM,REV-001,4010,Mar-2025,0.00,907219.55,907219.55,2025-03-10,JE-CM-2025-0012,Recurring subscription revenue - monthly
+NS,SLS-001,6204,Mar-2025,52092.53,0.00,52092.53,2025-03-10,JE-NS-2025-0040,CRM license fees - monthly subscription
+NS,HR-001,6502,Mar-2025,36676.35,0.00,36676.35,2025-03-10,JE-NS-2025-0062,Recruitment agency fees - position #5573
+NS,FAC-001,6713,Mar-2025,10976.12,0.00,10976.12,2025-03-10,JE-NS-2025-0072,HVAC system servicing - quarterly
+NS,CST-001,6908,Mar-2025,13438.76,0.00,13438.76,2025-03-10,JE-NS-2025-0099,Call center outsourcing - monthly
+NS,DEP-001,7506,Mar-2025,4493.01,0.00,4493.01,2025-03-10,JE-NS-2025-0110,"Depreciation - property, plant & equipment"
+PS,FIN-001,6811,Mar-2025,12024.17,0.00,12024.17,2025-03-10,JE-PS-2025-0089,External audit fees - Q1 interim
+SD,REV-001,4010,Mar-2025,0.00,125048.85,125048.85,2025-03-10,JE-SD-2025-0012,Platform usage fees - metered billing
+SD,HR-001,6501,Mar-2025,30776.26,0.00,30776.26,2025-03-10,JE-SD-2025-0065,Employee training program - batch #4268
+SD,RND-001,6602,Mar-2025,46639.74,0.00,46639.74,2025-03-10,JE-SD-2025-0071,R&D materials and prototyping - project #7955
+CM,FIN-001,6811,Mar-2025,13984.10,0.00,13984.10,2025-03-11,JE-CM-2025-0103,Banking fees and charges - monthly
+NS,FIN-001,6807,Mar-2025,20924.02,0.00,20924.02,2025-03-11,JE-NS-2025-0091,External audit fees - Q1 interim
+SD,MKT-001,6103,Mar-2025,43083.22,0.00,43083.22,2025-03-11,JE-SD-2025-0031,Trade show sponsorship - industry expo 9317
+CM,RND-001,6608,Mar-2025,42885.58,0.00,42885.58,2025-03-12,JE-CM-2025-0072,Lab equipment calibration - quarterly
+NS,FIN-001,6810,Mar-2025,12973.20,0.00,12973.20,2025-03-12,JE-NS-2025-0092,Accounting software subscription - monthly
+NS,CST-001,6912,Mar-2025,11587.98,0.00,11587.98,2025-03-12,JE-NS-2025-0101,Warranty claim processing - batch #3704
+PS,HR-001,6514,Mar-2025,16635.40,0.00,16635.40,2025-03-12,JE-PS-2025-0062,HR software subscription - monthly
+PS,CAP-001,7002,Mar-2025,9820.14,0.00,9820.14,2025-03-12,JE-PS-2025-0079,Equipment purchase - requisition #1861
+PS,IT-001,6405,Mar-2025,11683.49,0.00,11683.49,2025-03-12,JE-PS-2025-0111,Network infrastructure maintenance
+NS,HR-001,6512,Mar-2025,26683.65,0.00,26683.65,2025-03-13,JE-NS-2025-0063,Employee training program - batch #9785
+PS,REV-001,4010,Mar-2025,0.00,228949.31,228949.31,2025-03-13,JE-PS-2025-0012,Recurring subscription revenue - monthly
+SD,COGS-001,5009,Mar-2025,27943.28,0.00,27943.28,2025-03-13,JE-SD-2025-0020,Direct labor allocation - production run #7347
+CM,REV-001,4010,Mar-2025,0.00,512523.11,512523.11,2025-03-14,JE-CM-2025-0008,Consulting engagement revenue - client #2084
+CM,DEP-001,7511,Mar-2025,9644.78,0.00,9644.78,2025-03-14,JE-CM-2025-0112,Amortization - intangible assets
+NS,FAC-001,6700,Mar-2025,8515.50,0.00,8515.50,2025-03-14,JE-NS-2025-0074,Facility security services - monthly
+PS,FIN-001,6801,Mar-2025,23325.83,0.00,23325.83,2025-03-14,JE-PS-2025-0090,Accounting software subscription - monthly
+CM,MKT-001,6107,Mar-2025,25490.13,0.00,25490.13,2025-03-17,JE-CM-2025-0030,Digital ad campaign - Q1 brand awareness
+CM,CAP-001,7012,Mar-2025,30182.41,0.00,30182.41,2025-03-17,JE-CM-2025-0090,Equipment purchase - requisition #7325
+CM,DEP-001,7503,Mar-2025,22127.07,0.00,22127.07,2025-03-17,JE-CM-2025-0111,"Depreciation - property, plant & equipment"
+NS,CAP-001,7012,Mar-2025,16407.17,0.00,16407.17,2025-03-17,JE-NS-2025-0082,Facility improvement project - phase #4997
+NS,CST-001,6900,Mar-2025,10855.18,0.00,10855.18,2025-03-17,JE-NS-2025-0100,Customer support platform - subscription
+PS,COGS-001,5009,Mar-2025,187842.99,0.00,187842.99,2025-03-17,JE-PS-2025-0023,Raw materials purchase - supplier batch #6549
+PS,ADM-003,6311,Mar-2025,32162.34,0.00,32162.34,2025-03-17,JE-PS-2025-0051,Postage and courier services
+PS,HR-001,6507,Mar-2025,13485.57,0.00,13485.57,2025-03-17,JE-PS-2025-0061,Employee training program - batch #7779
+PS,HR-001,6503,Mar-2025,12025.33,0.00,12025.33,2025-03-17,JE-PS-2025-0063,Employee wellness program - Q1
+PS,DEP-001,7514,Mar-2025,5653.67,0.00,5653.67,2025-03-17,JE-PS-2025-0104,Depreciation - office equipment & fixtures
+PS,IT-001,6403,Mar-2025,12107.45,0.00,12107.45,2025-03-17,JE-PS-2025-0110,Cloud hosting fees - monthly allocation
+SD,COGS-001,5010,Mar-2025,83021.99,0.00,83021.99,2025-03-17,JE-SD-2025-0021,Factory overhead allocation - period close
+SD,ADM-003,6304,Mar-2025,12991.09,0.00,12991.09,2025-03-17,JE-SD-2025-0049,Office supplies replenishment - monthly
+SD,ADM-003,6300,Mar-2025,46748.91,0.00,46748.91,2025-03-17,JE-SD-2025-0050,Postage and courier services
+SD,IT-001,6405,Mar-2025,33327.29,0.00,33327.29,2025-03-17,JE-SD-2025-0056,Cloud hosting fees - monthly allocation
+SD,HR-001,6501,Mar-2025,10383.74,0.00,10383.74,2025-03-17,JE-SD-2025-0064,Recruitment agency fees - position #5807
+SD,FAC-001,6701,Mar-2025,11288.16,0.00,11288.16,2025-03-17,JE-SD-2025-0079,Building maintenance - monthly service
+SD,CAP-001,7006,Mar-2025,34097.80,0.00,34097.80,2025-03-17,JE-SD-2025-0087,Equipment purchase - requisition #3009
+CM,COGS-001,5010,Mar-2025,23750.00,0.00,23750.00,2025-03-18,JE-CM-2025-0342,Raw materials receipt - steel alloy batch #4418
+CM,COGS-001,5010,Mar-2025,23750.00,0.00,23750.00,2025-03-18,JE-CM-2025-0342,Raw materials receipt - steel alloy batch #4418
+NS,MKT-001,6102,Mar-2025,121143.71,0.00,121143.71,2025-03-18,JE-NS-2025-0032,Trade show sponsorship - industry expo 4044
+PS,FAC-001,6706,Mar-2025,5867.25,0.00,5867.25,2025-03-18,JE-PS-2025-0069,Building maintenance - monthly service
+SD,COGS-001,5005,Mar-2025,77955.21,0.00,77955.21,2025-03-18,JE-SD-2025-0019,Raw materials purchase - supplier batch #6962
+SD,IT-001,6411,Mar-2025,41808.14,0.00,41808.14,2025-03-18,JE-SD-2025-0057,Network infrastructure maintenance
+SD,IT-001,6400,Mar-2025,24704.57,0.00,24704.57,2025-03-18,JE-SD-2025-0058,Server hardware refresh - rack #7397
+CM,ADM-003,6313,Mar-2025,40457.88,0.00,40457.88,2025-03-19,JE-CM-2025-0048,Corporate insurance premium - monthly
+NS,REV-001,4010,Mar-2025,0.00,641137.83,641137.83,2025-03-19,JE-NS-2025-0010,Product sales revenue - customer orders
+NS,SLS-001,6206,Mar-2025,55603.56,0.00,55603.56,2025-03-19,JE-NS-2025-0039,Sales commission payout - period Mar-2025
+NS,ADM-003,6300,Mar-2025,36324.86,0.00,36324.86,2025-03-19,JE-NS-2025-0050,Postage and courier services
+SD,RND-001,6609,Mar-2025,51586.53,0.00,51586.53,2025-03-19,JE-SD-2025-0073,Research software licenses - renewal
+SD,DEP-001,7508,Mar-2025,4684.12,0.00,4684.12,2025-03-19,JE-SD-2025-0103,"Depreciation - property, plant & equipment"
+CM,SLS-001,6209,Mar-2025,98310.61,0.00,98310.61,2025-03-20,JE-CM-2025-0038,Sales commission payout - period Mar-2025
+CM,CAP-001,7010,Mar-2025,27318.95,0.00,27318.95,2025-03-20,JE-CM-2025-0093,Technology upgrade - infrastructure #2644
+NS,IC-PAY,2510,Mar-2025,0.00,22000.00,-22000.00,2025-03-20,IC-NS-PS-PAY-2025-Q1,Intercompany payable - IT consulting from Pinnacle Services Q1
+NS,REV-001,4010,Mar-2025,0.00,575340.52,575340.52,2025-03-20,JE-NS-2025-0013,Project milestone billing - deliverable #2139
+NS,DEP-001,7506,Mar-2025,4034.86,0.00,4034.86,2025-03-20,JE-NS-2025-0113,Amortization - software development costs
+PS,IC-REC,1510,Mar-2025,22000.00,0.00,22000.00,2025-03-20,IC-PS-NS-2025-Q1,Intercompany receivable - IT consulting to NorthStar Logistics Q1
+CM,IC-PAY,2510,Mar-2025,0.00,18500.00,-18500.00,2025-03-21,IC-CM-SD-PAY-2025-Q1,Intercompany payable - digital marketing from Summit Digital Q1
+NS,IT-001,6404,Mar-2025,30105.96,0.00,30105.96,2025-03-21,JE-NS-2025-0055,Cloud hosting fees - monthly allocation
+NS,DEP-001,7504,Mar-2025,15324.79,0.00,15324.79,2025-03-21,JE-NS-2025-0111,Amortization - intangible assets
+PS,REV-001,4010,Mar-2025,0.00,161116.37,161116.37,2025-03-21,JE-PS-2025-0011,Project milestone billing - deliverable #3504
+PS,REV-001,4010,Mar-2025,0.00,346783.81,346783.81,2025-03-21,JE-PS-2025-0014,Managed services revenue - SLA billing
+SD,IC-REC,1510,Mar-2025,18500.00,0.00,18500.00,2025-03-21,IC-SD-CM-2025-Q1-MKT,Intercompany receivable - digital marketing to Cascade Manufacturing Q1
+NS,IC-REC,1510,Mar-2025,67500.00,0.00,67500.00,2025-03-22,IC-NS-PS-2025-Q1,Intercompany receivable - logistics services to Pinnacle Services Q1
+CM,COGS-001,5004,Mar-2025,806528.21,0.00,806528.21,2025-03-24,JE-CM-2025-0021,Raw materials purchase - supplier batch #8135
+CM,MKT-001,6115,Mar-2025,67429.87,0.00,67429.87,2025-03-24,JE-CM-2025-0031,Trade show sponsorship - industry expo 8342
+CM,IT-001,6414,Mar-2025,29364.62,0.00,29364.62,2025-03-24,JE-CM-2025-0055,Cloud hosting fees - monthly allocation
+CM,IT-001,6407,Mar-2025,55635.38,0.00,55635.38,2025-03-24,JE-CM-2025-0056,Network infrastructure maintenance
+CM,FAC-001,6704,Mar-2025,41625.08,0.00,41625.08,2025-03-24,JE-CM-2025-0081,HVAC system servicing - quarterly
+CM,CAP-001,7004,Mar-2025,51087.48,0.00,51087.48,2025-03-24,JE-CM-2025-0091,Facility improvement project - phase #9115
+CM,FIN-001,6809,Mar-2025,17807.12,0.00,17807.12,2025-03-24,JE-CM-2025-0101,Accounting software subscription - monthly
+CM,DEP-001,7509,Mar-2025,13228.15,0.00,13228.15,2025-03-24,JE-CM-2025-0113,Depreciation - office equipment & fixtures
+NS,COGS-001,5000,Mar-2025,718265.45,0.00,718265.45,2025-03-24,JE-NS-2025-0023,Direct labor allocation - production run #2528
+NS,FAC-001,6709,Mar-2025,16319.53,0.00,16319.53,2025-03-24,JE-NS-2025-0071,Building maintenance - monthly service
+NS,FAC-001,6705,Mar-2025,13148.85,0.00,13148.85,2025-03-24,JE-NS-2025-0073,Janitorial services - monthly contract
+PS,SLS-001,6206,Mar-2025,25371.15,0.00,25371.15,2025-03-24,JE-PS-2025-0041,CRM license fees - monthly subscription
+PS,FAC-001,6715,Mar-2025,9810.23,0.00,9810.23,2025-03-24,JE-PS-2025-0070,HVAC system servicing - quarterly
+PS,CAP-001,7002,Mar-2025,7969.74,0.00,7969.74,2025-03-24,JE-PS-2025-0081,Vehicle fleet addition - unit #5458
+PS,DEP-001,7510,Mar-2025,4894.97,0.00,4894.97,2025-03-24,JE-PS-2025-0102,"Depreciation - property, plant & equipment"
+SD,REV-001,4010,Mar-2025,0.00,130684.13,130684.13,2025-03-24,JE-SD-2025-0009,Service revenue - contract fulfillment
+SD,SLS-001,6215,Mar-2025,21778.01,0.00,21778.01,2025-03-24,JE-SD-2025-0041,Client entertainment - account #7081
+SD,FIN-001,6815,Mar-2025,10330.92,0.00,10330.92,2025-03-24,JE-SD-2025-0096,Tax advisory services - quarterly
+SD,DEP-001,7509,Mar-2025,4492.07,0.00,4492.07,2025-03-24,JE-SD-2025-0104,Amortization - intangible assets
+CM,IC-REC,1510,Mar-2025,45000.00,0.00,45000.00,2025-03-25,IC-CM-SD-2025-Q1,Intercompany receivable - manufacturing services to Summit Digital Q1
+CM,HR-001,6510,Mar-2025,34227.15,0.00,34227.15,2025-03-25,JE-CM-2025-0063,Recruitment agency fees - position #5102
+NS,ADM-003,6314,Mar-2025,60575.14,0.00,60575.14,2025-03-25,JE-NS-2025-0049,Office supplies replenishment - monthly
+PS,ADM-003,6302,Mar-2025,40557.66,0.00,40557.66,2025-03-25,JE-PS-2025-0050,Office supplies replenishment - monthly
+PS,CST-001,6910,Mar-2025,21713.98,0.00,21713.98,2025-03-25,JE-PS-2025-0096,Customer support platform - subscription
+SD,IC-PAY,2510,Mar-2025,0.00,42000.00,-42000.00,2025-03-25,IC-SD-CM-2025-Q1,Intercompany payable - manufacturing services from Cascade Manufacturing Q1
+CM,COGS-001,5015,Mar-2025,722036.22,0.00,722036.22,2025-03-26,JE-CM-2025-0023,Factory overhead allocation - period close
+NS,COGS-001,5007,Mar-2025,436344.43,0.00,436344.43,2025-03-26,JE-NS-2025-0024,Factory overhead allocation - period close
+PS,REV-001,4010,Mar-2025,0.00,136883.48,136883.48,2025-03-26,JE-PS-2025-0013,Freight and logistics services revenue
+SD,MKT-001,6101,Mar-2025,28851.59,0.00,28851.59,2025-03-26,JE-SD-2025-0032,Marketing collateral printing - brochure run
+PS,COGS-001,5003,Mar-2025,174992.70,0.00,174992.70,2025-03-27,JE-PS-2025-0024,Direct labor allocation - production run #8673
+PS,DEP-001,7508,Mar-2025,3992.59,0.00,3992.59,2025-03-27,JE-PS-2025-0105,Amortization - software development costs
+SD,COGS-001,5010,Mar-2025,106369.52,0.00,106369.52,2025-03-27,JE-SD-2025-0022,Materials requisition - work order WO-2079
+SD,FIN-001,6804,Mar-2025,5039.25,0.00,5039.25,2025-03-27,JE-SD-2025-0094,External audit fees - Q1 interim
+CM,SLS-001,6206,Mar-2025,54569.39,0.00,54569.39,2025-03-28,JE-CM-2025-0039,CRM license fees - monthly subscription
+NS,REV-001,4010,Mar-2025,0.00,618584.14,618584.14,2025-03-28,JE-NS-2025-0012,Manufacturing output billing - production lot #6925
+NS,CST-001,6914,Mar-2025,6678.08,0.00,6678.08,2025-03-28,JE-NS-2025-0102,Customer satisfaction survey - Q1
+NS,REV-001,4010,Mar-2025,60000.00,0.00,-60000.00,2025-03-28,JE-NS-2025-0389,"Revenue reversal - duplicate billing correction, invoice INV-2025-0847"
+CM,REV-001,4010,Mar-2025,0.00,920976.54,920976.54,2025-03-31,JE-CM-2025-0011,Platform usage fees - metered billing
+NS,COGS-001,5003,Mar-2025,322830.12,0.00,322830.12,2025-03-31,JE-NS-2025-0022,Raw materials purchase - supplier batch #1828
+NS,MKT-001,6105,Mar-2025,54606.29,0.00,54606.29,2025-03-31,JE-NS-2025-0031,Digital ad campaign - Q1 brand awareness
+NS,SLS-001,6202,Mar-2025,24143.91,0.00,24143.91,2025-03-31,JE-NS-2025-0041,Client entertainment - account #5002
+NS,IT-001,6405,Mar-2025,33005.26,0.00,33005.26,2025-03-31,JE-NS-2025-0056,Network infrastructure maintenance
+NS,IT-001,6413,Mar-2025,19688.78,0.00,19688.78,2025-03-31,JE-NS-2025-0057,Server hardware refresh - rack #1406
+NS,CAP-001,7006,Mar-2025,13993.05,0.00,13993.05,2025-03-31,JE-NS-2025-0081,Equipment purchase - requisition #7291
+PS,REV-001,4010,Mar-2025,0.00,336267.03,336267.03,2025-03-31,JE-PS-2025-0010,Consulting engagement revenue - client #9317
+PS,COGS-001,5012,Mar-2025,174097.54,0.00,174097.54,2025-03-31,JE-PS-2025-0026,Materials requisition - work order WO-6992
+PS,SLS-001,6214,Mar-2025,23936.92,0.00,23936.92,2025-03-31,JE-PS-2025-0040,Sales commission payout - period Mar-2025
+PS,HR-001,6506,Mar-2025,5853.70,0.00,5853.70,2025-03-31,JE-PS-2025-0060,Recruitment agency fees - position #8046
+PS,FAC-001,6703,Mar-2025,10224.58,0.00,10224.58,2025-03-31,JE-PS-2025-0071,Janitorial services - monthly contract
+PS,FAC-001,6711,Mar-2025,6737.94,0.00,6737.94,2025-03-31,JE-PS-2025-0072,Facility security services - monthly
+PS,IT-001,6405,Mar-2025,24009.06,0.00,24009.06,2025-03-31,JE-PS-2025-0112,Server hardware refresh - rack #6231
+SD,SLS-001,6208,Mar-2025,24330.96,0.00,24330.96,2025-03-31,JE-SD-2025-0040,CRM license fees - monthly subscription

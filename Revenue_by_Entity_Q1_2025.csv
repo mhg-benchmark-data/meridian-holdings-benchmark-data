@@ -1,0 +1,15 @@
+# Revenue Report - Preliminary Close Extract - Generated 2025-04-02
+Entity_ID,Entity_Code,Entity_Name,Month,Revenue_Amount
+MHG-NS-001,NS,NorthStar Logistics,Jan,2150000.00
+MHG-NS-001,NS,NorthStar Logistics,Feb,2210000.00
+MHG-NS-001,NS,NorthStar Logistics,Mar,2340000.00
+MHG-CM-002,CM,Cascade Manufacturing,Jan,3420000.00
+MHG-CM-002,CM,Cascade Manufacturing,Feb,3380000.00
+MHG-CM-002,CM,Cascade Manufacturing,Mar,3510000.00
+MHG-PS-003,PS,Pinnacle Services,Jan,1150000.00
+MHG-PS-003,PS,Pinnacle Services,Feb,1180000.00
+MHG-PS-003,PS,Pinnacle Services,Mar,1210000.00
+MHG-SD-004,SD,Summit Digital,Jan,890000.00
+MHG-SD-004,SD,Summit Digital,Feb,920000.00
+MHG-SD-004,SD,Summit Digital,Mar,965000.00
+# Source: Preliminary monthly close extract, generated 2025-04-02. Subject to final adjustments.
